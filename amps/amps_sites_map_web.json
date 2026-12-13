@@ -1,0 +1,52 @@
+{
+ "box_km": [
+  383.6564779349118,
+  1964.6054949425068,
+  492.3772692917924,
+  2079.0785670175937
+ ],
+ "aspect": 1.052908745847187,
+ "sites": [
+  {
+   "name": "Maitri",
+   "fx": 0.41557139081960875,
+   "fy": 0.1252992089044897,
+   "elev_m": 111,
+   "sea_km": 80.1
+  },
+  {
+   "name": "Route km 75",
+   "fx": 0.13186080855323998,
+   "fy": 0.45026193213466065,
+   "elev_m": 1206,
+   "sea_km": 123.3
+  },
+  {
+   "name": "Humboldt Mountains",
+   "fx": 0.17738819353382326,
+   "fy": 0.8777004954421341,
+   "elev_m": 1593,
+   "sea_km": 169.2
+  },
+  {
+   "name": "Route km 140",
+   "fx": 0.5942163656351757,
+   "fy": 0.6456372151295519,
+   "elev_m": 1019,
+   "sea_km": 130.9
+  },
+  {
+   "name": "Lake Untersee",
+   "fx": 0.8438452292649947,
+   "fy": 0.7982429144810901,
+   "elev_m": 593,
+   "sea_km": 145.1
+  }
+ ],
+ "elev_note": "Elevation: Bedmap3 surface (m above sea level). Distance to sea: shortest straight line to the nearest Bedmap3 ocean cell (approximate; the ice front moves).",
+ "north_deg": 12,
+ "size_km": [
+  109,
+  114
+ ]
+}
